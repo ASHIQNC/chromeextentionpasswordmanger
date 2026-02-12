@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Frontend Reality Checker",
+  "version": "0.1",
+  "description": "Detect common frontend issues instantly",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "index.html"
+  }
+}
+
+
+//latest working manifest file for verison 1 password manager
+{
+  "manifest_version": 3,
+  "name": "Vault Manager",
+  "version": "1.0",
+  "description": "Vault password manager",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": ["storage"]
+}

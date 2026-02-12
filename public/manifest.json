@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Vault Manager",
+  "version": "1.0",
+  "description": "Vault password manager",
+
+  "action": {
+    "default_popup": "index.html"
+  },
+
+  "permissions": ["storage", "activeTab", "scripting", "notifications"],
+
+  "host_permissions": ["<all_urls>"],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"]
+    }
+  ]
+}
