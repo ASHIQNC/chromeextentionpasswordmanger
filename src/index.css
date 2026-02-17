@@ -1,4 +1,4 @@
-@tailwind base;
+/* @tailwind base;
 @tailwind components;
 @tailwind utilities;
 @import 'tailwindcss';
@@ -21,4 +21,129 @@ body {
 
 .animate-fadeIn {
   animation: fadeIn 0.2s ease-out;
+} */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import 'tailwindcss';
+/* Dark Mode Root Variables */
+:root {
+  --bg-primary: #f3f4f6;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f9fafb;
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+  --border-color: #e5e7eb;
+}
+
+html.dark,
+.dark {
+  --bg-primary: #111827;
+  --bg-secondary: #1f2937;
+  --bg-tertiary: #374151;
+  --text-primary: #f3f4f6;
+  --text-secondary: #9ca3af;
+  --border-color: #4b5563;
+}
+
+/* Apply dark mode globally */
+html.dark,
+html.dark body {
+  background-color: #111827 !important;
+  color: #f3f4f6 !important;
+}
+
+html body {
+  background-color: #f3f4f6;
+  color: #111827;
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+}
+
+/* Dark mode utility classes */
+.dark .bg-card {
+  background-color: #1f2937 !important;
+}
+
+.dark .text-primary {
+  color: #f3f4f6 !important;
+}
+
+.dark .text-secondary {
+  color: #9ca3af !important;
+}
+
+.dark .border-primary {
+  border-color: #4b5563 !important;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-tertiary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+/* Force dark mode on specific elements */
+html.dark .bg-white {
+  background-color: #1f2937 !important;
+}
+
+html.dark .bg-gray-50 {
+  background-color: #374151 !important;
+}
+
+html.dark .bg-gray-100 {
+  background-color: #111827 !important;
+}
+
+html.dark .bg-purple-50 {
+  background-color: #374151 !important;
+}
+
+html.dark .bg-indigo-50 {
+  background-color: #374151 !important;
+}
+html.dark .text-gray-800,
+html.dark .text-gray-900 {
+  color: #f3f4f6 !important;
+}
+
+html.dark .text-gray-600,
+html.dark .text-gray-700 {
+  color: #d1d5db !important;
+}
+
+html.dark .text-gray-500 {
+  color: #9ca3af !important;
+}
+
+html.dark .border-gray-300 {
+  border-color: #4b5563 !important;
+}
+
+/* Ensure inputs work in dark mode */
+html.dark input,
+html.dark textarea {
+  background-color: #374151 !important;
+  color: #f3f4f6 !important;
+  border-color: #4b5563 !important;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #9ca3af !important;
 }

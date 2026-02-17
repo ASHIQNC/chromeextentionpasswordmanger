@@ -322,6 +322,10 @@ export default function Login() {
           <p className='text-xs text-gray-400'>
             🔒 Your passwords are encrypted and stored locally
           </p>
+
+          <p className='text-xs text-gray-500 mt-2'>
+            © {new Date().getFullYear()} ASR. All rights reserved.
+          </p>
         </div>
       </div>
     </div>
